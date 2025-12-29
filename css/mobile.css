@@ -1,0 +1,484 @@
+@charset "utf-8";
+/* CSS Document */
+
+@media (max-width: 991px) {
+	#navbarResponsive {
+		padding-top: 20px;
+	}
+}
+
+/*mobile*/
+
+@media (max-width: 576px) {
+	  #mainNav{
+		padding-top: 20px;
+
+	  }
+	  #mainNav .navbar-nav .nav-item .nav-link{
+		color: #000000;
+	  }
+	  #mainNav .navbar-toggler{
+	  }
+	  
+	  #mainNav .navbar-nav .nav-item.main-menu .nav-link:first-child{
+		margin-top: 
+	  }
+	  
+      #subNav {
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+        border: none;
+		  background-color: #ffffff;
+        transition: padding-top 0.3s ease-in-out, padding-bottom 0.3s ease-in-out;
+		  height: 90px;
+      }
+      #subNav .navbar-brand {
+        font-size: 1.5em;
+        transition: font-size 0.3s ease-in-out;
+		margin-left: 20px;
+      }
+      #subNav .navbar-brand img {
+        height: 2rem;
+        transition: height 0.3s ease-in-out;
+      }
+      #subNav.navbar-shrink {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        background-color: #ffffff;
+      }
+      #subNav.navbar-shrink .navbar-brand {
+        font-size: 1em;
+      }
+      #subNav.navbar-shrink .navbar-brand svg,
+      #subNav.navbar-shrink .navbar-brand img {
+        height: 1.5rem;
+      }
+      #subNav .navbar-nav .nav-item {
+        margin-right: 1rem;
+        width: 110px;
+        text-align: center;
+      }
+      #subNav .navbar-nav .nav-item:last-child {
+        margin-right: 0;
+      }
+
+	  #subNav #navbarResponsive {
+		  margin-top: 20px;
+	  }
+	
+	.navbar-toggler{
+		position: absolute;
+		right: 0.5rem;
+		top: 28px;
+	}
+	.container-sm, .container {
+      max-width: 540px;
+    }
+    .container,
+    .container-fluid,
+    .container-xxl,
+    .container-xl,
+    .container-lg,
+    .container-md,
+    .container-sm {
+        max-width: 540px;
+      --bs-gutter-x: 0rem;
+      --bs-gutter-y: 0;
+      width: 100%;
+      padding-right: 0;
+      padding-left: 0;
+      margin-right: auto;
+      margin-left: auto;
+    }
+	
+	.wrap-about .wrap-vision{
+		padding: 0 10px;
+	}
+
+	
+	/*메인페이지*/
+	.slick-ele {
+		margin-left: 0;
+	}
+	
+	.index-mobile{
+		width: 100% !important;
+		margin-bottom: 30px;
+	}
+	
+	/*히스토리 메뉴*/
+	.d-flex{
+		border: 0!important;
+	}
+	
+	/*회사소개 페이지*/
+	
+	.slick-ele2 {
+		padding: 50px 30px;
+		height: 300px!important;
+	}
+	
+	.wrap-about{
+		margin-top: 0!important;
+	}
+	
+	.wrap-slick{
+		padding-top: 0px;
+	}
+	
+	.txt1-right-companyinfo{
+		font-size: 23px!important;
+	}
+	
+	.txt2-right-companyinfo{
+		text-align: justify;
+	}
+	
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con{
+        font-size: 14px!important;
+		letter-spacing: -1.2px;
+    }
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con p{
+		margin: 0;
+	}
+	
+	/*.slick-initialized .slick-slide {
+		width: 100%!important;
+	}*/
+	
+	.wrap-top-banner {
+		border: 0px;
+	}
+	
+	.about-img{
+		width: 100%;
+		max-width: none;
+		margin-top: 25px;
+	}
+	
+	/* 서비스 - 마케팅/홍보 */
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-con{
+		font-size: 16px;
+	}
+	
+	.text-center{
+		padding: 0 10px;
+	}
+	
+	.process li{
+		width: auto;
+		margin: 0 5px;
+		font-size: 14px;
+		letter-spacing: -1px;
+	}
+	
+	.process li:nth-child(even){
+		width: 20px;
+		height: 20px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .wrap-btn{
+		margin-bottom: 10px;
+	}
+	
+	/* B2B 페이지 */
+	.process2 li{
+		width: auto;
+		margin: 0 3px;
+		font-size: 12px;
+		letter-spacing: -1px;
+	}
+	
+	.process2 li:nth-child(even){
+		width: 15px;
+		height: 15px;
+	}
+	
+	/*플랫폼 페이지*/
+	.platform{
+		flex-direction: column;
+		align-items: center;
+	}
+	
+	.platform p{
+		font-size: 14px;
+	}
+	
+	.platform p img{
+		width: 100%;
+	}
+	.komts{
+		margin-bottom: 15px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-margin {
+		margin-bottom: 30px;
+	}
+	
+	/* 견적문의 */
+	.wrap-form-contact .row-contact {
+		width: 100%;
+		margin-left: 0;
+	}
+	
+	.footer{
+		padding: 0 10px;
+	}
+
+}
+
+/*일반해상도 태블릿*/
+@media (max-width: 767px) {
+		/*메인페이지*/
+	.slick-ele {
+		margin-left: 0;
+	}
+	
+	.index-mobile{
+		width: 100% !important;
+		margin-bottom: 30px;
+	}
+	
+	/*히스토리 메뉴*/
+	.d-flex{
+		border: 0!important;
+	}
+	
+	/*회사소개 페이지*/
+	
+	.slick-ele2 {
+		padding: 50px 30px;
+		height: 300px!important;
+	}
+	
+	.wrap-about{
+		margin-top: 0!important;
+	}
+	
+	/*.wrap-slick{
+		height: 300px;
+	}*/
+	
+	.txt1-right-companyinfo{
+		font-size: 23px!important;
+	}
+	
+	.txt2-right-companyinfo{
+		text-align: justify;
+	}
+	
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con{
+        font-size: 14px!important;
+		letter-spacing: -1.2px;
+    }
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con p{
+		margin: 0;
+	}
+	
+	/*.slick-initialized .slick-slide {
+		width: 100%!important;
+	}*/
+	
+	.wrap-top-banner {
+		border: 0px;
+	}
+	
+	.about-img{
+		width: 100%;
+		max-width: none;
+		margin-top: 25px;
+	}
+	
+	/* 서비스 - 마케팅/홍보 */
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-con{
+		font-size: 16px;
+	}
+	
+	.text-center{
+		padding: 0 10px;
+	}
+	
+	.process li{
+		width: auto;
+		margin: 0 5px;
+		font-size: 14px;
+		letter-spacing: -1px;
+	}
+	
+	.process li:nth-child(even){
+		width: 20px;
+		height: 20px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .wrap-btn{
+		margin-bottom: 10px;
+	}
+	
+	/* B2B 페이지 */
+	.process2 li{
+		width: auto;
+		margin: 0 3px;
+		font-size: 12px;
+		letter-spacing: -1px;
+	}
+	
+	.process2 li:nth-child(even){
+		width: 15px;
+		height: 15px;
+	}
+	
+	/*플랫폼 페이지*/
+	.platform{
+		flex-direction: column;
+		align-items: center;
+	}
+	
+	.platform p{
+		font-size: 14px;
+	}
+	
+	.platform p img{
+		width: 100%;
+	}
+	.komts{
+		margin-bottom: 15px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-margin {
+		margin-bottom: 30px;
+	}
+	
+	/* 견적문의 */
+	.wrap-form-contact .row-contact {
+		width: 100%;
+		margin-left: 0;
+	}
+}
+
+/*고해상도 태블릿*/
+@media (max-width: 1399px) {
+		/*메인페이지*/
+	.slick-ele {
+		margin-left: 0;
+	}
+	
+	.index-mobile{
+		width: 100% !important;
+		margin-bottom: 30px;
+	}
+	
+	/*히스토리 메뉴*/
+	.d-flex{
+		border: 0!important;
+	}
+	
+	/*회사소개 페이지*/
+	
+	.slick-ele2 {
+		padding: 50px 30px;
+		height: 300px!important;
+	}
+	
+	.wrap-about{
+		margin-top: 0!important;
+	}
+	
+	/*.wrap-slick{
+		height: 300px;
+	}*/
+	
+	.txt1-right-companyinfo{
+		font-size: 23px!important;
+	}
+	
+	.txt2-right-companyinfo{
+		text-align: justify;
+	}
+	
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con{
+        font-size: 14px!important;
+		letter-spacing: -1.2px;
+    }
+	.wrap-history .bigbox-history .wrap-monthcon .txt-con p{
+		margin: 0;
+	}
+	
+	/*.slick-initialized .slick-slide {
+		width: 100%!important;
+	}*/
+	
+	.wrap-top-banner {
+		border: 0px;
+	}
+	
+	.about-img{
+		width: 100%;
+		max-width: none;
+		margin-top: 25px;
+	}
+	
+	/* 서비스 - 마케팅/홍보 */
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-con{
+		font-size: 16px;
+	}
+	
+	.text-center{
+		padding: 0 10px;
+	}
+	
+	.process li{
+		width: auto;
+		margin: 0 5px;
+		font-size: 14px;
+		letter-spacing: -1px;
+	}
+	
+	.process li:nth-child(even){
+		width: 20px;
+		height: 20px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .wrap-btn{
+		margin-bottom: 10px;
+	}
+	
+	/* B2B 페이지 */
+	.process2 li{
+		width: auto;
+		margin: 0 3px;
+		font-size: 12px;
+		letter-spacing: -1px;
+	}
+	
+	.process2 li:nth-child(even){
+		width: 15px;
+		height: 15px;
+	}
+	
+	/*플랫폼 페이지*/
+	.platform{
+		flex-direction: column;
+		align-items: center;
+	}
+	
+	.platform p{
+		font-size: 14px;
+	}
+	
+	.platform p img{
+		width: 100%;
+	}
+	.komts{
+		margin-bottom: 15px;
+	}
+	
+	.wrap-service .wrap-01-exhibition .ele-01-exhibition .txt-margin {
+		margin-bottom: 30px;
+	}
+	
+	/* 견적문의 */
+	.wrap-form-contact .row-contact {
+		width: 100%;
+		margin-left: 0;
+	}
+}
